@@ -34,7 +34,7 @@ def login(user_credentials: OAuth2PasswordRequestForm = Depends(), db: Session =
  
 
      
-        models.User.email == user_credentials.username).first()
+         
 
     if not user:
         raise HTTPException(
