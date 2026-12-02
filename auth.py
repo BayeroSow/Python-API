@@ -41,5 +41,4 @@ def login(user_credentials: OAuth2PasswordRequestForm = Depends(), db: Session =
             
 
     
-         
-            status_code=status.HTTP_403_FORBIDDEN, detail=f"Invalid Credentials")
+          
