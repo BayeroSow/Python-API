@@ -32,8 +32,7 @@ def login(user_credentials: OAuth2PasswordRequestForm = Depends(), db: Session =
 
 
  
-@router.post('/login', response_model=schemas.Token)
- 
+  
   
   
       
