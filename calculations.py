@@ -49,7 +49,7 @@ class BankAccount():
 
     def withdraw(self, amount):
         if amount > self.balance:
-            raise InsufficientFunds("Insufficient funds in account")
+          
 
         
       
