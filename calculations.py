@@ -54,6 +54,6 @@ class BankAccount():
         self.balance -= amount
 
     def collect_interest(self):
-        self.balance *= 1.1
+      
 
 
