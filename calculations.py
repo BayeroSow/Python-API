@@ -48,8 +48,7 @@ class BankAccount():
         self.balance += amount
 
     def withdraw(self, amount):
-        if amount > self.balance:
-          
+       
 
         
       
