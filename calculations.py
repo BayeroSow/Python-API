@@ -52,8 +52,6 @@ class BankAccount():
             raise InsufficientFunds("Insufficient funds in account")
 
         self.balance -= amount
-
-    def collect_interest(self):
       
 
 
