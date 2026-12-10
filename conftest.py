@@ -176,11 +176,6 @@ def test_posts(test_user, session, test_user2):
         "owner_id": test_user2['id']
     }]
 
-    def create_post_model(post):
-        return models.Post(**post)
-
-    post_map = map(create_post_model, posts_data)
-    posts = list(post_map)
 
 
 
