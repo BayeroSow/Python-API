@@ -154,13 +154,7 @@ def test_posts(test_user, session, test_user2):
 
 
 
-
-@pytest.fixture
-def test_posts(test_user, session, test_user2):
-    posts_data = [{
-        "title": "first title",
-        "content": "first content",
-        "owner_id": test_user['id']
+ 
  
 
 
