@@ -20,8 +20,7 @@ settings = Settings()
 
 
 
-
-from pydantic import BaseSettings
+ 
 
 
  
