@@ -32,8 +32,8 @@ class Settings(BaseSettings):
     database_username: str
     secret_key: str
     algorithm: str
-    access_token_expire_minutes: int
- 
+    
+  
 
 
  
