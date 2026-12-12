@@ -167,9 +167,6 @@ def test_posts(test_user, session, test_user2):
     #                 models.Post(title="2nd title", content="2nd content", owner_id=test_user['id']), models.Post(title="3rd title", content="3rd content", owner_id=test_user['id'])])
     session.commit()
 
-    posts = session.query(models.Post).all()
-    return posts
-
 
 
 
